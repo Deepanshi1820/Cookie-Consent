@@ -1,0 +1,58 @@
+*{
+    padding: 0;
+    margin:0;
+}
+
+
+
+.cookie{
+    background-color: black;
+    display: none;
+    flex-direction: column;
+    height:300px;
+    width:380px;
+    color:white;
+    border-radius: 20px;
+  
+    position: fixed; 
+    bottom: 30px; 
+    left: 40px;
+    
+}
+
+img{
+    margin-left: 40px;
+    margin-top: 10px;
+}
+
+.para{
+    margin-top: 30px;
+    margin-left: 40px;
+    font-size: 25px;
+}
+
+.btn{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap:10px;
+   
+}
+
+.btn button{
+    font-size: 20px;
+    width:150px;
+    height:50px;
+    border-radius: 10px;
+    gap:10px;
+
+}
+
+.cookie.show{
+    display: flex !important;
+}
+
+
+
+
